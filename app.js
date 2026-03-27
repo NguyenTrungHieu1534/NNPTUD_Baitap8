@@ -25,7 +25,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 
 
-mongoose.connect('mongodb://localhost:27017/NNPTUD-C6');
+mongoose.connect('mongodb+srv://ngtrunghieu1534_db_user:TrungHieuDev%4022@nnptud.y6g6avm.mongodb.net/NNPTUD-C6?retryWrites=true&w=majority&appName=NNPTUD');
 mongoose.connection.on('connected', function () {
   console.log("connected");
 })
